@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "btn-blank-xsmall.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

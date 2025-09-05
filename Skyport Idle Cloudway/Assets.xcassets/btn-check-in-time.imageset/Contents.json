@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "btn-check-in-time.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
