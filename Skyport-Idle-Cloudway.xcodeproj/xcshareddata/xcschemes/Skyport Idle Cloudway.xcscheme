@@ -67,15 +67,6 @@
             ReferencedContainer = "container:Skyport-Idle-Cloudway.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
-      <MacroExpansion>
-         <BuildableReference
-            BuildableIdentifier = "primary"
-            BlueprintIdentifier = "6397278B2E62162900263C37"
-            BuildableName = "Skyport Idle Cloudway.app"
-            BlueprintName = "Skyport Idle Cloudway"
-            ReferencedContainer = "container:Skyport-Idle-Cloudway.xcodeproj">
-         </BuildableReference>
-      </MacroExpansion>
    </ProfileAction>
    <AnalyzeAction
       buildConfiguration = "Debug">
